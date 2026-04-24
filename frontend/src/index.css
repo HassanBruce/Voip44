@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #f8fafc;
+}
+
+.sidebar-link {
+  @apply flex items-center gap-3 px-4 py-2.5 rounded-lg text-sm font-medium transition-colors;
+}
+.sidebar-link.active {
+  @apply bg-primary-600 text-white;
+}
+.sidebar-link:not(.active) {
+  @apply text-slate-300 hover:bg-slate-700 hover:text-white;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+}
+
+.stat-card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-5;
+}
+
+.btn-primary {
+  @apply bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors;
+}
+.btn-secondary {
+  @apply bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium transition-colors;
+}
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors;
+}
+
+.input {
+  @apply w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+}
+
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+.badge-green { @apply badge bg-green-100 text-green-800; }
+.badge-red { @apply badge bg-red-100 text-red-800; }
+.badge-yellow { @apply badge bg-yellow-100 text-yellow-800; }
+.badge-blue { @apply badge bg-blue-100 text-blue-800; }
+.badge-gray { @apply badge bg-gray-100 text-gray-800; }
+
+.table-row {
+  @apply border-b border-slate-100 hover:bg-slate-50 transition-colors;
+}
