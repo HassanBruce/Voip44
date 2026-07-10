@@ -18,7 +18,7 @@
     "asterisk-manager": "^0.1.10",
     "uuid": "^9.0.0",
     "express-validator": "^7.0.1",
-    "morgan": "^1.10.0"
+    "morgan": "^1.11.0"
   },
   "devDependencies": {
     "nodemon": "^3.0.2"
